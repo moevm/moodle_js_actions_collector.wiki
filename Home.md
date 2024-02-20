@@ -9,4 +9,5 @@
 * 15.02 "Созвон-знакомство" - [протокол созвона](https://disk.yandex.ru/i/h1ZVMv1QXkTtAg)
 * [19.02 "Установочный созвон с заказчиком"](https://github.com/moevm/mse1h2024-moodle/wiki/Установочный-созвон-19.02)
 
-
+## Итерации
+* [Итерация 1](https://github.com/moevm/mse1h2024-moodle/wiki/Итерация1)
