@@ -10,6 +10,7 @@
 
 ## Итерации
 * [Итерация 1](https://github.com/moevm/mse1h2024-moodle/wiki/Итерация1)
+* [Итерация 2](https://github.com/moevm/mse1h2024-moodle/wiki/Итерация2)
 
 ## Макет проекта в фигме
 [Ссылка на макет](https://www.figma.com/file/uFwFYYwGHrrNUxHwdqOEeL/Полина-Королева's-team-library?type=design&node-id=0%3A1&mode=design&t=SJIcjoq7Fxcn7kyO-1)
