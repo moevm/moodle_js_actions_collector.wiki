@@ -13,4 +13,4 @@
 Плотность временной шкалы зависит от выбранного пользователем промежутка, события могут быть отфильтрованы с помощью поиска.
 
 
-Для более детальной информации и примеров можно обратиться к [документации Chartjs](https://www.chartjs.org/docs/latest/samples/information.html) и к [документации vue-chartjs](https://vue-chartjs.org/guide/#creating-your-first-chart)
+Для более детальной информации и примеров кода можно обратиться к [документации Chartjs](https://www.chartjs.org/docs/latest/samples/information.html) и к [документации vue-chartjs](https://vue-chartjs.org/guide/#creating-your-first-chart)
